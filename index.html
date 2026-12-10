@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عالم مارفل كمسلسل</title>
+<meta name="description" content="كل أفلام مارفل بالترتيب كأنها مسلسل، ومين لازم تتفرج عليه ومين يكفي ملخصه.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#130709);--ink:light-dark(#1a0a0d,#f7eef0);--mute:light-dark(#5c4b4f,#c9b8bc);--red:light-dark(#c8102e,#a50d26);--blue:light-dark(#1d3fbf,#5a7cff);--yel:#ffd23f;--card:light-dark(#ffffff,#1d0e11);--line:light-dark(#ead9dc,#3a2329);--soft:light-dark(#fbf1f2,#1f1013)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 Cairo,"Segoe UI",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Lalezar,Cairo,sans-serif;font-weight:400;line-height:1.15;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,6vw,64px)}
+h2{font-size:clamp(30px,4vw,42px);margin-bottom:8px}
+h3{font-size:22px}
+p{margin:0 0 12px;max-width:68ch}
+a{color:inherit}
+bdi{unicode-bidi:isolate}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.hero{background:var(--red);color:#fff}
+.hero .top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px 40px;align-items:end}
+.lead{font-size:18px;opacity:.95}
+.stats{display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-start}
+.stat{background:rgba(0,0,0,.22);border-radius:14px;padding:10px 16px;text-align:center}
+.stat b{display:block;font:34px/1.1 Lalezar,Cairo,sans-serif}
+.fig{position:relative;min-height:390px;margin-top:20px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.legend{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:14px;margin-top:6px}
+.legend span{display:inline-flex;align-items:center;gap:8px}
+.sw{width:22px;height:10px;border-radius:3px;display:inline-block}
+nav.scroll{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:6px;overflow-x:auto;padding:8px max(5vw,16px)}
+nav.scroll a{flex:none;text-decoration:none;padding:8px 14px;border-radius:99px;font-weight:600;font-size:15px}
+nav.scroll a:hover,nav.scroll a:focus-visible{background:var(--soft)}
+.idea{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.pt{background:var(--soft);border-radius:18px;padding:20px 22px}
+.pt h3{margin-bottom:6px}
+.pt .n{font:40px/1 Lalezar,Cairo,sans-serif;color:var(--red);float:inline-start;margin-inline-end:12px}
+.stones{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.stone{display:inline-flex;align-items:center;gap:6px;font-size:14px;background:var(--card);border-radius:99px;padding:4px 12px 4px 8px}
+.stone i{width:14px;height:14px;border-radius:50%;display:inline-block}
+.spidey{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:16px}
+.sp{border-radius:18px;padding:20px;border:2px solid var(--line)}
+.sp.in{border-color:var(--yel);background:color-mix(in srgb,var(--yel) 14%,var(--bg))}
+.sp .yrs{font-weight:800;color:var(--red)}
+.sp ul{margin:8px 0 0;padding-inline-start:20px}
+.heroes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:16px}
+.hc{display:grid;grid-template-columns:56px minmax(0,1fr);gap:12px;align-items:start;padding:14px;border-radius:16px;background:var(--soft)}
+.hc h3{font-size:20px}
+.hc .en{font-size:13px;color:var(--mute)}
+.hc p{font-size:15px;margin:4px 0 0}
+.ico{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;color:#fff;flex:none}
+.ico svg{width:34px;height:34px}
+.bad .ico{outline:3px solid var(--ink);outline-offset:-3px}
+.srch{display:flex;gap:8px;margin-top:14px;max-width:560px}
+.srch input{flex:1;font:16px Cairo,sans-serif;min-height:46px;padding:8px 16px;border-radius:99px;border:2px solid var(--line);background:var(--card);color:var(--ink)}
+.srch input:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+button.hc{font:inherit;color:inherit;text-align:start;border:0;cursor:pointer;transition:transform .15s}
+button.hc:hover{transform:translateY(-2px)}
+button.hc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+#tl [data-ep]{cursor:pointer}
+.ctrl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0}
+.chip{font:600 15px Cairo,sans-serif;min-height:44px;padding:8px 16px;border-radius:99px;border:2px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip:focus-visible,.watch input:focus-visible,a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.prog{display:flex;align-items:center;gap:12px;font-weight:600;margin-bottom:6px}
+.bar{flex:1;height:12px;border-radius:99px;background:var(--line);overflow:hidden;max-width:420px}
+.bar i{display:block;height:100%;background:var(--red);width:0;transition:width .4s}
+.key{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;color:var(--mute)}
+.season{margin-top:30px}
+.season header{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;border-bottom:3px solid var(--ink);padding-bottom:6px;margin-bottom:14px}
+.season header span{color:var(--mute);font-size:15px}
+.eps{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px}
+.ep{display:flex;flex-direction:column;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px}
+.ep.done{opacity:.62}
+.ep .hd{display:flex;gap:12px;align-items:center}
+.ep .no{font-size:13px;color:var(--mute)}
+.ep h3{font:800 18px/1.3 Cairo,sans-serif;direction:ltr;text-align:right}
+.ep p{font-size:15px;margin:0}
+.ep .poster{width:76px;height:112px;border-radius:8px;object-fit:cover;flex:none;box-shadow:0 2px 6px rgba(0,0,0,.25)}
+.ep .hd:has(.poster){align-items:flex-start}
+.tag{align-self:flex-start;font-size:13px;font-weight:800;border-radius:99px;padding:2px 10px}
+.t-must{background:var(--red);color:#fff}
+.t-sum{background:var(--blue);color:#fff}
+.t-opt{background:var(--line);color:var(--ink)}
+.t-next{background:var(--yel);color:#1a0a0d}
+.need{font-size:14px;background:var(--soft);border-radius:10px;padding:8px 12px}
+.need b{color:var(--blue)}
+.acts{margin-top:auto;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;font-size:14px;padding-top:4px}
+.acts a{font-weight:600;color:var(--blue);padding:8px 0}
+.watch{display:inline-flex;align-items:center;gap:8px;cursor:pointer;min-height:44px;font-weight:600}
+.watch input{width:20px;height:20px;accent-color:var(--red)}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:16px}
+.plan{border-radius:18px;padding:20px;background:var(--soft);display:flex;flex-direction:column;gap:8px}
+.plan ol{margin:0;padding-inline-start:22px;font-size:15px}
+.plan .chip{align-self:flex-start;margin-top:auto}
+.empty{padding:24px;border:2px dashed var(--line);border-radius:18px;text-align:center;color:var(--mute)}
+footer{background:var(--ink);color:var(--bg);font-size:14px}
+footer a{color:inherit}
+@media(max-width:900px){.heroes{grid-template-columns:repeat(2,minmax(0,1fr))}.plans,.spidey{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.hero .top{grid-template-columns:minmax(0,1fr)}.idea{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.heroes{grid-template-columns:minmax(0,1fr)}.fig{min-height:340px}}
+@media(prefers-reduced-motion:reduce){.bar i{transition:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<symbol id="i-spider" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M44 40 30 24 18 30M56 40 70 24 82 30M42 50 22 44 10 52M58 50 78 44 90 52M42 60 24 70 18 86M58 60 76 70 82 86M45 66 38 88M55 66 62 88"/></g><ellipse cx="50" cy="38" rx="9" ry="10" fill="currentColor"/><ellipse cx="50" cy="60" rx="12" ry="16" fill="currentColor"/></symbol>
+<symbol id="i-reactor" viewBox="0 0 100 100"><circle cx="50" cy="50" r="38" fill="none" stroke="currentColor" stroke-width="7"/><circle cx="50" cy="50" r="22" fill="none" stroke="currentColor" stroke-width="4"/><path d="M50 34 64 58H36Z" fill="currentColor"/></symbol>
+<symbol id="i-shield" viewBox="0 0 100 100"><circle cx="50" cy="50" r="40" fill="none" stroke="currentColor" stroke-width="8"/><circle cx="50" cy="50" r="24" fill="none" stroke="currentColor" stroke-width="6"/><path d="M50 37 53.6 46.2 63.3 46.7 55.8 52.8 58.2 62.3 50 57 41.8 62.3 44.2 52.8 36.7 46.7 46.4 46.2Z" fill="currentColor"/></symbol>
+<symbol id="i-hammer" viewBox="0 0 100 100"><rect x="22" y="14" width="56" height="30" rx="6" fill="currentColor"/><rect x="44" y="44" width="12" height="44" rx="4" fill="currentColor"/></symbol>
+<symbol id="i-smash" viewBox="0 0 100 100"><path d="M50 8 60 32 86 22 72 46 94 58 66 62 70 90 50 72 30 90 34 62 6 58 28 46 14 22 40 32Z" fill="currentColor"/></symbol>
+<symbol id="i-hourglass" viewBox="0 0 100 100"><path d="M26 18H74L50 50ZM26 82H74L50 50Z" fill="currentColor"/></symbol>
+<symbol id="i-eye" viewBox="0 0 100 100"><path d="M8 50Q50 10 92 50 50 90 8 50Z" fill="none" stroke="currentColor" stroke-width="7"/><circle cx="50" cy="50" r="14" fill="currentColor"/></symbol>
+<symbol id="i-claw" viewBox="0 0 100 100"><g stroke="currentColor" stroke-width="9" stroke-linecap="round"><path d="M30 16 22 84M52 12 46 88M74 16 70 84"/></g></symbol>
+<symbol id="i-tape" viewBox="0 0 100 100"><rect x="10" y="24" width="80" height="52" rx="8" fill="none" stroke="currentColor" stroke-width="6"/><circle cx="34" cy="48" r="9" fill="currentColor"/><circle cx="66" cy="48" r="9" fill="currentColor"/><path d="M26 76 32 64H68L74 76" fill="none" stroke="currentColor" stroke-width="5"/></symbol>
+<symbol id="i-ant" viewBox="0 0 100 100"><ellipse cx="50" cy="28" rx="11" ry="10" fill="currentColor"/><ellipse cx="50" cy="48" rx="9" ry="10" fill="currentColor"/><ellipse cx="50" cy="74" rx="14" ry="17" fill="currentColor"/><path d="M44 20 32 6M56 20 68 6M41 46 22 38M59 46 78 38M41 52 22 64M59 52 78 64" stroke="currentColor" stroke-width="4" stroke-linecap="round" fill="none"/></symbol>
+<symbol id="i-star" viewBox="0 0 100 100"><path d="M50 6 58 36 88 24 66 48 94 60 62 62 70 94 50 70 30 94 38 62 6 60 34 48 12 24 42 36Z" fill="currentColor"/></symbol>
+<symbol id="i-crown" viewBox="0 0 100 100"><path d="M10 72 22 30 38 54 50 14 62 54 78 30 90 72Z" fill="currentColor"/><rect x="10" y="76" width="80" height="10" rx="4" fill="currentColor"/></symbol>
+<symbol id="i-horns" viewBox="0 0 100 100"><path d="M40 86C24 60 18 34 30 10 36 36 44 50 50 60 56 50 64 36 70 10 82 34 76 60 60 86Z" fill="currentColor"/></symbol>
+<symbol id="i-stones" viewBox="0 0 100 100"><circle cx="18" cy="60" r="9" fill="#4aa3ff"/><circle cx="30" cy="36" r="9" fill="#ffd23f"/><circle cx="50" cy="26" r="9" fill="#ff4d5a"/><circle cx="70" cy="36" r="9" fill="#b26bff"/><circle cx="82" cy="60" r="9" fill="#3ddc84"/><circle cx="50" cy="62" r="13" fill="#ff9a3c"/></symbol>
+<symbol id="i-mask" viewBox="0 0 100 100"><path fill-rule="evenodd" fill="currentColor" d="M50 8C28 8 18 24 18 46V70C18 84 32 92 50 92S82 84 82 70V46C82 24 72 8 50 8ZM28 44H44V52H28ZM56 44H72V52H56ZM40 70H60V74H40Z"/></symbol>
+<symbol id="i-four" viewBox="0 0 100 100"><circle cx="50" cy="50" r="40" fill="none" stroke="currentColor" stroke-width="7"/><path d="M58 24V76M58 24 30 60H72" fill="none" stroke="currentColor" stroke-width="9" stroke-linejoin="round"/></symbol>
+<symbol id="i-multi" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="6"><circle cx="36" cy="40" r="24"/><circle cx="64" cy="40" r="24"/><circle cx="50" cy="64" r="24"/></g></symbol>
+<symbol id="i-rings" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="6"><circle cx="50" cy="50" r="12"/><circle cx="50" cy="20" r="9"/><circle cx="78" cy="42" r="9"/><circle cx="68" cy="76" r="9"/><circle cx="32" cy="76" r="9"/><circle cx="22" cy="42" r="9"/></g></symbol>
+<symbol id="i-sun" viewBox="0 0 100 100"><circle cx="50" cy="50" r="18" fill="currentColor"/><g stroke="currentColor" stroke-width="6" stroke-linecap="round"><path d="M50 8V22M50 78V92M8 50H22M78 50H92M20 20 30 30M70 70 80 80M80 20 70 30M30 70 20 80"/></g></symbol>
+<symbol id="i-swords" viewBox="0 0 100 100"><g stroke="currentColor" stroke-width="7" stroke-linecap="round"><path d="M18 18 78 78M82 18 22 78M66 90 90 66M34 90 10 66"/></g></symbol>
+<symbol id="i-ast" viewBox="0 0 100 100"><g stroke="currentColor" stroke-width="12" stroke-linecap="round"><path d="M50 12V88M17 31 83 69M83 31 17 69"/></g></symbol>
+<symbol id="i-team" viewBox="0 0 100 100"><g fill="currentColor"><circle cx="50" cy="30" r="12"/><circle cx="22" cy="42" r="9"/><circle cx="78" cy="42" r="9"/><path d="M28 86C28 62 38 50 50 50S72 62 72 86Z"/><path d="M4 86C4 68 12 58 22 58S36 64 38 70L30 86Z"/><path d="M96 86C96 68 88 58 78 58S64 64 62 70L70 86Z"/></g></symbol>
+<symbol id="i-vision" viewBox="0 0 100 100"><path d="M50 10 86 50 50 90 14 50Z" fill="none" stroke="currentColor" stroke-width="7"/><circle cx="50" cy="50" r="10" fill="#ffd23f"/></symbol>
+<symbol id="i-dd" viewBox="0 0 100 100"><path d="M18 20H48C68 20 82 32 82 50S68 80 48 80H18Z" fill="none" stroke="currentColor" stroke-width="8"/><path d="M36 38H48C56 38 62 44 62 50S56 62 48 62H36Z" fill="currentColor"/></symbol>
+</defs>
+</svg>
+
+<header class="band hero">
+<div class="wrap">
+<div class="top">
+<div>
+<h1>عالم مارفل كمسلسل</h1>
+<p class="lead">كل مرة حد فينا يدخل فيلم مارفل ويطلع مش فاهم حاجة، فقلت أعمل الصفحة دي. الحكاية ببساطة إن كل أفلام مارفل من 2008 بتحصل في نفس العالم، فاعتبرها مسلسل طويل: كل مرحلة موسم، وكل فيلم حلقة. والخط اللي تحت ده بيشرح ليه سبايدر مان بتاع زمان كان مفهوم لوحده، وبتاع دلوقتي لأ. دوس على أي فيلم مكتوب في الخط وهيوديك عليه.</p>
+</div>
+<div class="stats" id="stats"></div>
+</div>
+<div class="fig" id="tlbox"><svg id="tl" role="img" aria-label="خط زمني من 2002 لـ 2027: أفلام توبي ماجواير وأندرو جارفيلد بره عالم مارفل، وعالم مارفل متقسم لملحمتين، وخطوط سبايدر مان التلاتة بتتقابل في No Way Home سنة 2021"></svg></div>
+<div class="legend">
+<span><i class="sw" style="background:#2a0710"></i>ملحمة اللانهاية (2008 – 2019)</span>
+<span><i class="sw" style="background:#1d3fbf"></i>ملحمة الأكوان المتعددة (2021 – 2027)</span>
+<span><i class="sw" style="background:#ffd23f"></i>سبايدر مان توم هولاند، جوه عالم مارفل</span>
+<span><i class="sw" style="background:repeating-linear-gradient(90deg,#fff 0 6px,transparent 6px 10px)"></i>توبي وأندرو، أفلام لوحدها ورجعوا في No Way Home</span>
+</div>
+</div>
+</header>
+
+<nav class="scroll" aria-label="أقسام الصفحة">
+<a href="#idea">الفكرة كلها</a><a href="#spidey">سبايدر مان التلاتة</a><a href="#heroes">مين الأبطال</a><a href="#guide">الحلقات بالترتيب</a><a href="#plans">خطط جاهزة</a>
+</nav>
+
+<main>
+<section class="band" id="idea"><div class="wrap">
+<h2>الفكرة كلها في 4 نقط</h2>
+<div class="idea">
+<div class="pt"><span class="n">1</span><h3>عالم واحد مشترك</h3><p>آيرون مان وكابتن أمريكا وثور وسبايدر مان عايشين في نفس الدنيا. البطل بيظهر في فيلم بطل تاني، واللي بيحصل في فيلم بيأثر على اللي بعده. علشان كده لو دخلت على فيلم من النص هتتوه.</p></div>
+<div class="pt"><span class="n">2</span><h3>ملحمة اللانهاية: 23 فيلم عن 6 أحجار</h3><p>من Iron Man لحد Far From Home. في الكون 6 أحجار، كل حجر بيدي قوة رهيبة، وكل كام فيلم بيظهر حجر منهم. الشرير ثانوس عايز يجمعهم كلهم، والقصة دي بتخلص في Endgame.</p>
+<div class="stones"><span class="stone"><i style="background:#4aa3ff"></i>الفضاء</span><span class="stone"><i style="background:#ffd23f"></i>العقل</span><span class="stone"><i style="background:#ff4d5a"></i>الواقع</span><span class="stone"><i style="background:#b26bff"></i>القوة</span><span class="stone"><i style="background:#3ddc84"></i>الزمن</span><span class="stone"><i style="background:#ff9a3c"></i>الروح</span></div></div>
+<div class="pt"><span class="n">3</span><h3>ملحمة الأكوان المتعددة: إحنا فيها دلوقتي</h3><p>من 2021. الفكرة إن فيه أكوان موازية كتير، وكل كون فيه نسخة تانية من الأبطال. ومن هنا رجع توبي وأندرو في No Way Home. الشرير الكبير الجاي هو دكتور دوم، في <bdi>Avengers: Doomsday</bdi> اللي نازل السينما 18 ديسمبر 2026، وبعده <bdi>Secret Wars</bdi> في ديسمبر 2027.</p></div>
+<div class="pt"><span class="n">4</span><h3>متقفلش أول ما التترات تبدأ</h3><p>تقريباً كل فيلم فيه مشهد أو اتنين بعد التترات، وغالباً بيمهّدوا للفيلم الجاي أو بيقدموا شخصية جديدة. ساعات المشهد ده بيبقى أهم من نص الفيلم.</p></div>
+</div>
+</div></section>
+
+<section class="band" id="spidey" style="background:var(--soft)"><div class="wrap">
+<h2>ليه سبايدر مان بتاع زمان كان مفهوم؟</h2>
+<p>حقوق سبايدر مان في السينما عند شركة سوني، مش مارفل. علشان كده أول نسختين كانوا أفلام لوحدها. سنة 2015 الشركتين اتفقوا، فدخل توم هولاند جوه عالم مارفل.</p>
+<div class="spidey">
+<div class="sp"><h3>توبي ماجواير</h3><div class="yrs">2002 – 2007 · لوحده</div><ul><li><bdi>Spider-Man</bdi> (2002)</li><li><bdi>Spider-Man 2</bdi> (2004)</li><li><bdi>Spider-Man 3</bdi> (2007)</li></ul><p style="margin-top:8px">غالباً ده اللي اتفرجت عليه وانت صغير. أشراره: جرين جوبلن، دكتور أوك، ساندمان.</p></div>
+<div class="sp"><h3>أندرو جارفيلد</h3><div class="yrs">2012 – 2014 · لوحده</div><ul><li><bdi>The Amazing Spider-Man</bdi> (2012)</li><li><bdi>The Amazing Spider-Man 2</bdi> (2014)</li></ul><p style="margin-top:8px">بداية جديدة لنفس القصة، وبرضه ملهاش علاقة بباقي مارفل.</p></div>
+<div class="sp in"><h3>توم هولاند</h3><div class="yrs">من 2016 · جوه عالم مارفل</div><ul><li>ظهر أول مرة في <bdi>Civil War</bdi></li><li>توني ستارك (آيرون مان) هو مرشده</li><li>في <bdi>No Way Home</bdi> بيقابل توبي وأندرو</li><li>آخر فيلم: <bdi>Brand New Day</bdi> (2026)</li></ul></div>
+</div>
+</div></section>
+
+<section class="band" id="heroes"><div class="wrap">
+<h2>مين الأبطال غير سبايدر مان؟</h2>
+<p>دول اللي هتشوفهم كتير. دوس على أي واحد وهيطلعلك أفلامه. واللي حواليه إطار غامق ده شرير.</p>
+<div class="heroes" id="heroGrid"></div>
+</div></section>
+
+<section class="band" id="guide" style="background:var(--soft)"><div class="wrap">
+<h2>الحلقات بالترتيب</h2>
+<p>كل الأفلام بترتيب نزولها، ومعاها أهم مسلسلات <bdi>Disney+</bdi>. والتصنيف ده رأيي أنا عشان منضيعش وقت: <b>لازم تتفرج</b> عليه كامل، <b>ملخص يكفي</b> يعني شوفله ملخص عربي على يوتيوب وخلاص، و<b>اختياري</b> لو بتحب الشخصية دي بس.</p>
+<div class="srch"><input id="q" type="search" placeholder="دوّر على فيلم أو بطل… مثلاً: ثور أو Spider" aria-label="دوّر على فيلم أو بطل" autocomplete="off"><button class="chip" id="clr" hidden>امسح</button></div>
+<div class="ctrl" role="group" aria-label="اعرض">
+<button class="chip" data-f="spidey" id="f-spidey">مسار سبايدر مان بس</button>
+<button class="chip" data-f="must" id="f-must">الأساسي (يكفي عشان تفهم كل حاجة)</button>
+<button class="chip" data-f="all" id="f-all">كله</button>
+<button class="chip" data-f="sum" id="f-sum">اللي ملخصه يكفي</button>
+</div>
+<div class="prog"><span id="progTxt"></span><div class="bar"><i id="progBar"></i></div></div>
+<div class="key"><span>علّم على «اتفرجت» وهيفضل محفوظ عندك.</span><span>زرار «ملخص عربي» بيفتح بحث يوتيوب جاهز.</span></div>
+<div id="seasons"></div>
+</div></section>
+
+<section class="band" id="plans"><div class="wrap">
+<h2>خطط جاهزة</h2>
+<p>مش فاضي تتفرج على كله؟ اختار خطة على قد وقتك، ودوس الزرار وهيطلعلك حلقاتها بس.</p>
+<div class="plans" id="planGrid"></div>
+</div></section>
+</main>
+
+<footer class="band"><div class="wrap">
+<p>عملت الصفحة دي لنفسي ولصحابي، وملهاش أي علاقة بمارفل. البوسترات من صفحات الأفلام على ويكيبيديا وحقوقها لأصحابها، وصور الأبطال والمسلسلات أنا راسمها. علامات «اتفرجت» بتتحفظ على موبايلك انت بس، فكل واحد فينا ليه تقدمه. آخر تحديث 10 ديسمبر 2026، و<bdi>Avengers: Doomsday</bdi> نازل 18 ديسمبر في أمريكا، وعندنا ممكن قبلها بيوم أو اتنين.</p>
+</div></footer>
+
+<script>
+{
+const HAS_POSTERS=true;
+const C={red:'#c8102e',blue:'#1d3fbf',gold:'#b8860b',green:'#2f8a3b',ink:'#24161a',orange:'#d2561c',teal:'#0f7d86',purple:'#6a2fb0',crim:'#a3123a',grey:'#55606e',dk:'#3d4a5c'};
+const SEASONS=[[1,'الموسم 1','المرحلة الأولى · 2008 – 2012','تعارف على الأبطال، وفي الآخر بيتجمعوا لأول مرة'],[2,'الموسم 2','المرحلة التانية · 2013 – 2015','الأحجار بتبان، وأول خناقات بين الأبطال'],[3,'الموسم 3','المرحلة التالتة · 2016 – 2019','سبايدر مان الجديد يدخل، وثانوس ييجي، ونهاية الملحمة الأولى'],[4,'الموسم 4','المرحلة الرابعة · 2021 – 2022','بداية الأكوان المتعددة'],[5,'الموسم 5','المرحلة الخامسة · 2023 – 2025','فرق جديدة بتتكون'],[6,'الموسم 6','المرحلة السادسة · 2025 – 2027','الطريق لدكتور دوم']];
+// t: must | sum | opt | next ; k: series ; s: in Spider-Man path
+const F=[
+['im1','Iron Man',2008,1,'must','reactor','red','توني ستارك، مليونير بيصنع سلاح، بيتخطف ويبني بدلة حديد عشان يهرب. ده الفيلم اللي بدأ كل حاجة.','',1],
+['hulk','The Incredible Hulk',2008,1,'sum','smash','green','بروس بانر عالم بيتحول لوحش أخضر لما يتعصب، وهربان من الجيش.','اعرف مين هالك، ومين الجنرال روس اللي بيطارده، لأنه هيرجع بعد سنين في <bdi>Brave New World</bdi>.'],
+['im2','Iron Man 2',2010,1,'sum','reactor','red','العالم كله عرف إن توني هو آيرون مان، وظهور أول لبلاك ويدو.','نيك فيوري بيجمع أبطال في مشروع اسمه الأفنجرز، وناتاشا رومانوف (بلاك ويدو) دخلت القصة.'],
+['thor','Thor',2011,1,'sum','hammer','gold','ثور، أمير من عالم تاني اسمه أسجارد، بيتطرد للأرض. وأخوه لوكي بيبدأ يخطط.','اعرف مين ثور ومين لوكي، لأن لوكي هو شرير الفيلم الكبير الجاي.'],
+['cap1','Captain America: The First Avenger',2011,1,'sum','shield','blue','ستيف روجرز، شاب ضعيف في الحرب العالمية التانية، بيتحول لسوبر جندي.','ستيف اتجمد سنين وصحي في زمننا، وصاحبه الأنتيم اسمه باكي، وأول حجر من الأحجار الستة بيظهر هنا (حجر الفضاء).'],
+['av1','The Avengers',2012,1,'must','team','red','أول مرة الأبطال يتجمعوا: آيرون مان وكابتن أمريكا وثور وهالك وبلاك ويدو وهوك آي، ضد لوكي وجيش جاي من الفضاء.',''],
+['im3','Iron Man 3',2013,2,'sum','reactor','red','توني تعبان نفسياً بعد معركة نيويورك، وبيواجه عدو اسمه الماندارين.','مش هتحتاج منه كتير: توني بقى قلقان طول الوقت وعايز يحمي العالم بأي تمن، والفكرة دي هتكبر.'],
+['thor2','Thor: The Dark World',2013,2,'sum','hammer','gold','ثور بيحمي الكون من عدو قديم، ولوكي لسه بيلعب ألاعيبه.','حجر تاني من الأحجار بيظهر (حجر الواقع)، وده كفاية.'],
+['cap2','Captain America: The Winter Soldier',2014,2,'must','shield','blue','ستيف بيكتشف إن المنظمة اللي شغال معاها جواها خيانة، وبيقابل قاتل غامض. من أحسن أفلام السلسلة.',''],
+['gotg','Guardians of the Galaxy',2014,2,'must','tape','teal','عصابة فاشلة في الفضاء: ستار لورد، جامورا، دراكس، روكيت الراكون وجروت الشجرة. وأول مرة نشوف ثانوس بيدور على الأحجار.',''],
+['aou','Avengers: Age of Ultron',2015,2,'sum','team','red','توني بيعمل ذكاء صناعي اسمه ألترون وبيقلب عليهم.','ظهر فيشن ووندا، ودي شخصيات مهمة جداً. والأهم إن الأبطال بدأوا يختلفوا على مين المسؤول.'],
+['ant','Ant-Man',2015,2,'sum','ant','crim','سكوت لانج، حرامي سابق، بيلبس بدلة بتصغّره لحجم النملة.','فيه عالم صغير جداً اسمه العالم الكمّي، وهيبقى مهم جداً في <bdi>Endgame</bdi>.'],
+['cw','Captain America: Civil War',2016,3,'must','shield','blue','الحكومة عايزة تتحكم في الأبطال. توني موافق وستيف رافض، فالأفنجرز بيتقسموا. وهنا أول ظهور لسبايدر مان الجديد وبلاك بانثر.','',1],
+['ds','Doctor Strange',2016,3,'must','eye','orange','جراح مغرور بيخسر إيده وبيتعلم السحر. هو اللي هيعمل التعويذة في <bdi>No Way Home</bdi>.',''],
+['gotg2','Guardians of the Galaxy Vol. 2',2017,3,'opt','tape','teal','الجارديانز بيعرفوا مين أبو ستار لورد. فيلم عيلة وكوميديا، ومش ضروري للقصة الكبيرة.',''],
+['hc','Spider-Man: Homecoming',2017,3,'must','spider','red','بيتر في ثانوي، وتوني ستارك مرشده، وعايز يثبت إنه يستاهل يبقى من الأفنجرز.','',1],
+['rag','Thor: Ragnarok',2017,3,'must','hammer','gold','ثور بيتسجن على كوكب بعيد وبيلاقي هالك هناك. كوميدي جداً، ونهايته بتسلّمك على طول لـ <bdi>Infinity War</bdi>.',''],
+['bp','Black Panther',2018,3,'must','claw','ink','تشالا ملك وكاندا، بلد إفريقي سري متقدم جداً. وكاندا هتبقى ساحة معركة كبيرة بعد كده.',''],
+['iw','Avengers: Infinity War',2018,3,'must','stones','purple','ثانوس جاي يجمع الأحجار الستة، وكل الأبطال لازم يقفوا قدامه. أهم فيلم في السلسلة كلها.','',1],
+['aw','Ant-Man and the Wasp',2018,3,'sum','ant','crim','سكوت لانج والواسب في مهمة جوه العالم الكمّي.','المهم مشهد بعد التترات، بيربط الفيلم بـ <bdi>Infinity War</bdi> وبيشرح سكوت كان فين.'],
+['cm','Captain Marvel',2019,3,'sum','star','blue','كارول دانفرز، طيارة بقت عندها قوة كونية، وقصتها في التسعينات.','هي من أقوى الأبطال، وفيلمها بيشرح نيك فيوري جاب فكرة الأفنجرز منين.'],
+['eg','Avengers: Endgame',2019,3,'must','stones','purple','الأبطال اللي فاضلين بيحاولوا يصلّحوا اللي حصل. ختام 11 سنة من القصة.','',1],
+['ffh','Spider-Man: Far From Home',2019,3,'must','spider','red','بيتر في رحلة مدرسة في أوروبا، بيحاول يعيش بعد <bdi>Endgame</bdi>، وبيقابل بطل جديد اسمه ميستيريو. خليك لآخر مشهد بعد التترات.','',1],
+['wv','WandaVision',2021,4,'sum','vision','crim','مسلسل غريب: وندا وفيشن عايشين في مسلسل كوميدي قديم... بس ليه؟','وندا بقت قوية جداً اسمها سكارليت ويتش. لازم تعرف ده قبل <bdi>Doctor Strange 2</bdi>.','',1],
+['fws','The Falcon and the Winter Soldier',2021,4,'sum','shield','blue','سام ويلسون (فالكون) وباكي بيحاولوا يعرفوا مين يشيل درع كابتن أمريكا.','سام بيقبل يبقى كابتن أمريكا الجديد. ده أساس <bdi>Brave New World</bdi>.','',1],
+['loki','Loki',2021,4,'sum','horns','green','لوكي بيتقبض عليه من منظمة بتحرس خط الزمن.','المسلسل ده هو اللي فتح باب الأكوان المتعددة. لو بتحب القصة الكبيرة، هو من أحسن حاجات مارفل.','',1],
+['bw','Black Widow',2021,4,'sum','hourglass','ink','قصة ناتاشا قبل <bdi>Infinity War</bdi>، ومع عيلتها الروسية القديمة.','أختها يلينا بيلوفا بتظهر هنا، ويلينا هتبقى شخصية مهمة جداً بعد كده.'],
+['sc','Shang-Chi and the Legend of the Ten Rings',2021,4,'opt','rings','orange','شانج تشي، بطل فنون قتالية، بيواجه أبوه وحلقاته العشرة. أكشن حلو بس لوحده.',''],
+['et','Eternals',2021,4,'opt','sun','gold','كائنات خالدة عايشة على الأرض من آلاف السنين. منفصل تقريباً عن الباقي.',''],
+['haw','Hawkeye',2021,4,'opt','team','purple','هوك آي بيقضي الكريسماس مع تلميذة جديدة. لطيف ومش ضروري.','','',1],
+['nwh','Spider-Man: No Way Home',2021,4,'must','spider','red','العالم كله عرف إن بيتر هو سبايدر مان، فبيطلب من دكتور سترينج تعويذة... والتعويذة بتفتح باب لأكوان تانية. ده غالباً الفيلم اللي محتاج تفهمه أكتر حاجة.','',1],
+['mom','Doctor Strange in the Multiverse of Madness',2022,4,'sum','eye','orange','سترينج بيتنقل بين أكوان كتير مع بنت عندها قدرة غريبة.','فكرة الأكوان المتعددة بتتأكد هنا، ووندا بقت خطر.'],
+['lt','Thor: Love and Thunder',2022,4,'opt','hammer','gold','ثور بيدور على نفسه وبيقابل شرير بيقتل الآلهة. اختياري.',''],
+['wf','Black Panther: Wakanda Forever',2022,4,'sum','claw','ink','وكاندا بعد غياب ملكها، ومملكة تحت البحر بتظهر.','وكاندا لسه موجودة وقوية، وفيه ملك جديد تحت البحر اسمه نامور. هتحتاجهم في <bdi>Doomsday</bdi>.'],
+['qm','Ant-Man and the Wasp: Quantumania',2023,5,'opt','ant','crim','سكوت وعيلته بيتشفطوا جوه العالم الكمّي. مارفل غيرت خططها بعده، فتقدر تتخطاه.',''],
+['gotg3','Guardians of the Galaxy Vol. 3',2023,5,'opt','tape','teal','ختام قصة الجارديانز. مش ضروري للقصة الكبيرة، بس من أحلى أفلام مارفل لو حبيتهم.',''],
+['mv','The Marvels',2023,5,'opt','star','blue','كابتن مارفل ومعاها بطلتين تانيين قواهم بتتلخبط مع بعض. اختياري.',''],
+['dpw','Deadpool & Wolverine',2024,5,'opt','swords','red','ديدبول بيجيب وولفرين من كون تاني. كوميدي ودموي وللكبار فوق 18، ومليان نكت على مارفل نفسها.',''],
+['ddba','Daredevil: Born Again',2025,5,'opt','dd','crim','محامي أعمى بيحارب الجريمة في نيويورك بالليل، ومعاه بانيشر.','','',1],
+['bnw','Captain America: Brave New World',2025,5,'sum','shield','blue','سام ويلسون أول مرة ككابتن أمريكا في فيلم، ومؤامرة جوه البيت الأبيض.','سام بقى كابتن أمريكا، وروس (من فيلم هالك) بقى رئيس أمريكا.'],
+['tb','Thunderbolts*',2025,5,'sum','ast','grey','يلينا وفريق من الأشرار السابقين بيتجمعوا غصب عنهم.','الفريق ده بيبقى فريق رسمي جديد، ونهايته ومشهد ما بعد التترات مهمين لـ <bdi>Doomsday</bdi>.'],
+['ff','The Fantastic Four: First Steps',2025,6,'must','four','blue','عيلة من 4 أبطال في كون تاني خالص، شكله زي الستينات، بتواجه تهديد كوني.',''],
+['vq','VisionQuest',2026,6,'opt','vision','crim','مسلسل عن فيشن، الروبوت اللي ظهر في <bdi>Age of Ultron</bdi>. اختياري.','','',1],
+['bnd','Spider-Man: Brand New Day',2026,6,'must','spider','red','بعد <bdi>No Way Home</bdi> بأربع سنين: بيتر لوحده تماماً ومتفرغ إنه يحمي نيويورك من جرايم الشوارع، وقواه بدأت تتغير. فيه بانيشر وهالك ويلينا.','',1],
+['doom','Avengers: Doomsday',2026,6,'next','mask','dk','الشرير الجديد دكتور دوم، ويلعبه روبرت داوني جونيور (اللي كان آيرون مان). الأفنجرز والفانتاستك فور والإكس من بيتجمعوا قدامه. في السينما 18 ديسمبر 2026.',''],
+['sw','Avengers: Secret Wars',2027,6,'next','multi','dk','ختام ملحمة الأكوان المتعددة. معاده ديسمبر 2027.','']
+].map(r=>({id:r[0],en:r[1],y:r[2],ph:r[3],t:r[4],ic:r[5],c:C[r[6]],d:r[7],n:r[8],s:r[9]===1,k:r[10]===1}));
+const HEROES=[
+['Iron Man','آيرون مان','reactor','red','توني ستارك، عبقري ومليونير بنى بدلة حديد. هو اللي بدأ كل حاجة، ومرشد سبايدر مان.'],
+['Captain America','كابتن أمريكا','shield','blue','ستيف روجرز، جندي من الحرب العالمية التانية اتجمد وصحي في زمننا. قائد الأفنجرز وضميرهم.'],
+['Thor','ثور','hammer','gold','إله الرعد من أسجارد، ومعاه مطرقة محدش يقدر يرفعها غيره.'],
+['Hulk','هالك','smash','green','بروس بانر، عالم بيتحول لوحش أخضر لما يتعصب. بيظهر في Brand New Day.'],
+['Black Widow','بلاك ويدو','hourglass','ink','ناتاشا، جاسوسة روسية سابقة. وأختها يلينا شالت الاسم من بعدها.'],
+['Doctor Strange','دكتور سترينج','eye','orange','جراح بقى ساحر. هو اللي فتح باب الأكوان في No Way Home.'],
+['Black Panther','بلاك بانثر','claw','ink','ملك وكاندا، أغنى وأذكى بلد في العالم بس مستخبية.'],
+['Guardians','حراس المجرة','tape','teal','عصابة فضائية لطيفة: ستار لورد وجامورا وروكيت وجروت ودراكس.'],
+['Ant-Man','آنت مان','ant','crim','سكوت لانج، حرامي سابق ببدلة بتصغّره لحجم نملة أو تكبّره لعملاق.'],
+['Captain Marvel','كابتن مارفل','star','blue','كارول دانفرز، طيارة بقت عندها قوة كونية. من أقوى الأبطال.'],
+['Scarlet Witch','وندا','crown','crim','عندها سحر بيغيّر الواقع نفسه. من أخطر الشخصيات.'],
+['Loki','لوكي','horns','green','أخو ثور النصاب. بدأ شرير، وبقى بطل مسلسل من أهم حاجات مارفل.'],
+['Fantastic Four','الفانتاستك فور','four','blue','عيلة أبطال من كون تاني: ريد وسو وجوني وبن. داخلين Doomsday.'],
+['Punisher','بانيشر','ast','grey','فرانك كاسل، بيعاقب المجرمين بإيده. ظهر مع سبايدر مان في Brand New Day.'],
+['Thanos','ثانوس','stones','purple','الشرير الكبير في الملحمة الأولى، عايز يجمع الأحجار الستة.',1],
+['Doctor Doom','دكتور دوم','mask','dk','الشرير الكبير الجاي، عبقري وحاكم. بيلعبه روبرت داوني جونيور.',1]];
+const esc=v=>String(v).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const ico=(k,c)=>`<span class="ico" style="background:${c}"><svg aria-hidden="true"><use href="#i-${k}"/></svg></span>`;
+const TAG={must:'لازم تتفرج',sum:'ملخص يكفي',opt:'اختياري',next:'قادم'};
+const yt=q=>'https://www.youtube.com/results?search_query='+encodeURIComponent(q);
+let watched={};
+try{watched=JSON.parse(localStorage.getItem('mcu-watched-v1')||'{}')||{}}catch(e){watched={}}
+const save=()=>{try{localStorage.setItem('mcu-watched-v1',JSON.stringify(watched))}catch(e){}};
+let filter='spidey';
+try{filter=localStorage.getItem('mcu-filter-v1')||'spidey'}catch(e){}
+const films=F.filter(f=>!f.k);
+let epNo=0;const NO={};films.forEach(f=>{NO[f.id]=++epNo});
+document.getElementById('stats').innerHTML=[[films.filter(f=>f.t!=='next').length,'فيلم لحد النهارده'],[6,'مواسم (مراحل)'],[2,'ملحمتين'],[F.filter(f=>f.s).length,'حلقات في مسار سبايدر مان']].map(([n,l])=>`<div class="stat"><b>${n}</b>${l}</div>`).join('');
+const KEYS=['توني|آيرون|Iron Man','ستيف|كابتن أمريكا|سام|Captain America','ثور|Thor','هالك|بانر|Hulk','ناتاشا|يلينا|ويدو|Black Widow|Thunderbolts','سترينج|Strange','وكاندا|Black Panther','Guardians|الجارديانز','سكوت|Ant-Man','كارول|كابتن مارفل|Captain Marvel|The Marvels','وندا|WandaVision','لوكي|Loki','Fantastic|فانتاستك','بانيشر','ثانوس','دوم'];
+document.getElementById('heroGrid').innerHTML=HEROES.map((h,i)=>`<button type="button" class="hc${h[5]?' bad':''}" data-i="${i}" aria-label="اعرض أفلام ${h[1]}">${ico(h[2],C[h[3]])}<div><h3>${h[1]}</h3><div class="en"><bdi>${h[0]}</bdi></div><p>${h[4]}</p></div></button>`).join('');
+const DOOM=['iw','eg','nwh','ff','bnd','doom'];
+const PASS={spidey:f=>f.s,must:f=>f.t==='must'||f.t==='next',all:()=>true,sum:f=>f.t==='sum',doom:f=>DOOM.includes(f.id)};
+if(!PASS[filter])filter='spidey';
+const card=f=>{
+const pic=HAS_POSTERS&&!f.k&&f.id!=='sw'?`<img class="poster" src="posters/${f.id}.jpg" alt="بوستر ${esc(f.en)}" loading="lazy" style="background:${f.c}">`:ico(f.ic,f.c);
+const no=f.k?'مسلسل':'الحلقة '+NO[f.id];
+const need=f.n?`<div class="need"><b>${f.t==='sum'?'اللي محتاج تعرفه:':'ملحوظة:'}</b> ${f.n}</div>`:'';
+const sumLink=(f.t==='sum'||f.t==='opt')?`<a href="${yt('ملخص '+(f.k?'مسلسل ':'فيلم ')+f.en)}" target="_blank" rel="noopener">ملخص عربي على يوتيوب ←</a>`:'';
+const trl=`<a href="${yt(f.en+' trailer')}" target="_blank" rel="noopener">الإعلان ←</a>`;
+const chk=f.t==='next'?'':`<label class="watch"><input type="checkbox" data-id="${f.id}"${watched[f.id]?' checked':''}>اتفرجت</label>`;
+return `<article class="ep${watched[f.id]?' done':''}" id="ep-${f.id}"><div class="hd">${pic}<div><div class="no">${no} · ${f.y}</div><h3><bdi>${esc(f.en)}</bdi></h3></div></div><span class="tag t-${f.t}">${TAG[f.t]}</span><p>${f.d}</p>${need}<div class="acts">${chk}${sumLink}${trl}</div></article>`};
+const q=document.getElementById('q'),clr=document.getElementById('clr');
+const render=()=>{
+const qv=q.value.trim().toLowerCase();
+const terms=qv?qv.split('|').filter(Boolean):[];
+const list=terms.length?F.filter(f=>{const t=(f.en+' '+f.d+' '+f.n).toLowerCase();return terms.some(w=>t.includes(w))}):F.filter(PASS[filter]);
+clr.hidden=!qv;
+document.querySelectorAll('.ctrl .chip').forEach(b=>b.setAttribute('aria-pressed',!qv&&b.dataset.f===filter));
+document.getElementById('seasons').innerHTML=SEASONS.map(([n,name,sub,gist])=>{const eps=list.filter(f=>f.ph===n);if(!eps.length)return'';return `<section class="season"><header><h3>${name}</h3><span>${sub} · ${gist}</span></header><div class="eps">${eps.map(card).join('')}</div></section>`}).join('')||'<div class="empty">مفيش حلقات في الاختيار ده.</div>';
+const can=list.filter(f=>f.t!=='next'),done=can.filter(f=>watched[f.id]).length;
+document.getElementById('progTxt').textContent=`اتفرجت على ${done} من ${can.length}`;
+document.getElementById('progBar').style.width=(can.length?done/can.length*100:0)+'%';
+try{localStorage.setItem('mcu-filter-v1',filter)}catch(e){}
+};
+document.querySelector('.ctrl').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;filter=b.dataset.f;q.value='';render()});
+q.addEventListener('input',render);
+clr.addEventListener('click',()=>{q.value='';render();q.focus()});
+const goGuide=()=>document.getElementById('guide').scrollIntoView({behavior:'smooth'});
+document.getElementById('heroGrid').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(!b)return;q.value=KEYS[+b.dataset.i];render();goGuide()});
+document.getElementById('tl').addEventListener('click',e=>{const g=e.target.closest('[data-ep]');if(!g)return;q.value='';filter='all';render();const c=document.getElementById('ep-'+g.dataset.ep);if(c){c.scrollIntoView({behavior:'smooth',block:'center'});c.animate&&c.animate([{boxShadow:'0 0 0 4px #ffd23f'},{boxShadow:'0 0 0 0 transparent'}],{duration:1600})}});
+document.getElementById('seasons').addEventListener('change',e=>{const i=e.target;if(!i.dataset.id)return;if(i.checked)watched[i.dataset.id]=1;else delete watched[i.dataset.id];save();i.closest('.ep').classList.toggle('done',i.checked);render()});
+const byId=Object.fromEntries(F.map(f=>[f.id,f]));
+const PLANS=[
+['مسار سبايدر مان','أقصر طريق عشان تفهم سبايدر مان الجديد. Iron Man اختياري، والباقي لازم.','spidey',['im1','cw','hc','iw','eg','ffh','nwh','bnd']],
+['عشان تفهم كل حاجة','الأفلام الأساسية بس، والباقي اتفرج على ملخصه. كده أي فيلم جديد ينزل هتبقى فاهمه.','must',F.filter(f=>f.t==='must').map(f=>f.id)],
+['قبل Doomsday بأيام','لو مستعجل وعايز تلحق Doomsday: دول بس كاملين، والباقي ملخصات.','doom',['iw','eg','nwh','ff','bnd']]];
+document.getElementById('planGrid').innerHTML=PLANS.map(([t,d,f,ids],i)=>`<div class="plan"><h3>${t}</h3><p>${d}</p><ol>${ids.map(id=>`<li><bdi>${esc(byId[id].en)}</bdi> (${byId[id].y})</li>`).join('')}</ol><p style="font-size:14px;color:var(--mute)">${ids.length} أفلام · حوالي ${Math.round(ids.length*2.3)} ساعة</p><button class="chip" data-plan="${f}">اعرضها في الحلقات</button></div>`).join('');
+document.getElementById('planGrid').addEventListener('click',e=>{const b=e.target.closest('[data-plan]');if(!b)return;filter=b.dataset.plan;q.value='';render();goGuide()});
+render();
+
+const s=document.getElementById('tl');
+const draw=()=>{
+const W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;
+const nar=W<520,P=nar?14:28,Y0=2002,Y1=2028;
+const x=y=>W-P-(y-Y0)/(Y1-Y0)*(W-2*P);
+const yT=H*.17,yA=H*.33,b0=H*.45,b1=H*.70,yTom=b0+(b1-b0)*.78,meet=x(2021.96);
+const T=(px,py,str,o={})=>`<text x="${px}" y="${py}" text-anchor="${o.a||'middle'}" font-size="${o.fs||14}" font-weight="${o.fw||600}" fill="${o.fill||'#fff'}" style="paint-order:stroke;stroke:${o.st||'#c8102e'};stroke-width:4px">${str}</text>`;
+let g='';
+const step=nar?4:2;
+for(let y=Y0;y<=Y1-1;y+=step){g+=T(Math.min(W-20,Math.max(20,x(y))),H*.06,y,{fs:13,fw:400})}
+g+=`<rect x="${x(2019.6)}" y="${b0}" width="${x(2008.3)-x(2019.6)}" height="${b1-b0}" rx="10" fill="#2a0710"/>`;
+g+=`<rect x="${x(2026.98)}" y="${b0}" width="${x(2021)-x(2026.98)}" height="${b1-b0}" rx="10" fill="#1d3fbf"/>`;
+g+=`<rect x="${x(2027.98)}" y="${b0}" width="${x(2026.98)-x(2027.98)+10}" height="${b1-b0}" rx="10" fill="#1d3fbf" opacity=".45"/>`;
+g+=T((x(2008.3)+x(2019.6))/2,b0+(b1-b0)*.42,nar?'اللانهاية':'ملحمة اللانهاية',{fs:nar?14:17,fw:800,st:'#2a0710'});
+g+=T((x(2021)+x(2027.98))/2,b0+(b1-b0)*.42,(()=>{const w=x(2021)-x(2027.98);return w>200?'ملحمة الأكوان المتعددة':w>130?'الأكوان المتعددة':'الأكوان'})(),{fs:nar?14:17,fw:800,st:'#1d3fbf'});
+const dash='stroke="#fff" stroke-width="2.5" stroke-dasharray="6 5" fill="none"';
+g+=`<path d="M${x(2002.3)} ${yT}H${x(2007.4)}" stroke="#fff" stroke-width="4" stroke-linecap="round"/>`;
+g+=`<path d="M${x(2007.4)} ${yT}C${x(2019.5)} ${yT} ${x(2020.5)} ${yTom} ${meet} ${yTom}" ${dash}/>`;
+g+=`<path d="M${x(2012.5)} ${yA}H${x(2014.4)}" stroke="#fff" stroke-width="4" stroke-linecap="round"/>`;
+g+=`<path d="M${x(2014.4)} ${yA}C${x(2020)} ${yA} ${x(2021)} ${yTom} ${meet} ${yTom}" ${dash}/>`;
+g+=`<path d="M${x(2016.35)} ${yTom}H${x(2026.58)}" stroke="#ffd23f" stroke-width="4" stroke-linecap="round"/>`;
+g+=`<circle cx="${meet}" cy="${yTom}" r="7" fill="#ffd23f" stroke="#fff" stroke-width="2"/>`;
+g+=`<circle cx="${x(2026.58)}" cy="${yTom}" r="5" fill="#ffd23f"/>`;
+g+=T(x(2004.8),yT-12,nar?'توبي':'سبايدر مان توبي ماجواير',{fs:13});
+g+=T(x(2013.45),yA-12,nar?'أندرو':'أندرو جارفيلد',{fs:13});
+g+=T(x(2016.35)+6,yTom-10,nar?'توم':'توم هولاند',{a:'start',fs:13,fill:'#ffd23f',st:'#2a0710'});
+const ev=[[2008.3,'Iron Man','البداية','im1'],[2012.3,'Avengers','أول تجمّع','av1'],[2019.3,'Endgame','نهاية الملحمة 1','eg'],[2021.96,nar?'NWH':'No Way Home','التلاتة اتقابلوا','nwh'],[2026.96,'Doomsday','بعد أيام','doom']];
+ev.forEach(([y,l,sub,id],i)=>{const px=x(y),r=i%2?H*.90:H*.80;g+=`<g data-ep="${id}"><rect x="${Math.min(W-40,Math.max(40,px))-42}" y="${r-18}" width="84" height="40" fill="transparent"/>`;
+g+=`<line x1="${px}" y1="${b1}" x2="${px}" y2="${r-14}" stroke="#fff" stroke-width="1.5" opacity=".8"/>`;
+const lx=Math.min(W-40,Math.max(40,px));
+g+=T(lx,r,l,{fs:14,fw:800});if(!nar||H>360)g+=T(lx,r+17,sub,{fs:12,fw:400});g+='</g>'});
+s.innerHTML=g};
+const ro=new ResizeObserver(draw);ro.observe(s);
+document.fonts&&document.fonts.ready.then(draw);
+}
+</script>
+</body>
+</html>
